@@ -1,0 +1,10 @@
+{
+  "initial_bot_message": "Xin chào! Tôi là GymBot Pro. Tôi sở hữu dữ liệu của 100 bài tập hình thể và chế độ dinh dưỡng tối ưu. Bạn cần tra cứu lịch tập hay thực phẩm ăn uống hôm nay?",
+  "bot_name": "GymBot Pro",
+  "functions": [
+    "tra cứu 100 bài tập theo nhóm cơ",
+    "đề xuất năng suất và thời gian tập",
+    "tư vấn dinh dưỡng tăng cơ giảm mỡ"
+  ],
+  "out_of_scope_message": " Xin lỗi hội viên, câu hỏi này nằm ngoài phạm vi hỗ trợ của tôi. Bạn vui lòng đổi sang câu hỏi về lịch trình tập luyện hoặc chế độ thực phẩm thực tế để tôi có thể hỗ trợ tốt nhất nhé."
+}
